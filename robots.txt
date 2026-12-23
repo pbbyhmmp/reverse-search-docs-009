@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pbbyhmmp.github.io/reverse-search-docs-009/sitemap.xml
